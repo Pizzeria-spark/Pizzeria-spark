@@ -18,7 +18,7 @@ feel free to c+h! I may b awkward and dry at 1st but im rlly nice and interactiv
 
 ‎ . ݁⋆ ۶ৎ ݁˖ . ݁
 
-‎" my fear faded away at the sound of his words . "
+‎" Wow , u should get a raise . "
 
 ‎⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
 
